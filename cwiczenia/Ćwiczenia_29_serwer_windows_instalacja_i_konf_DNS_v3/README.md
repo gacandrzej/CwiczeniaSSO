@@ -89,9 +89,9 @@
 
    ```bash
    # pytanie o rekordy txt 
-   dig @10.9.8.1 -t txt zsmeie.abcd 
+   dig @10.9.8.1 -t txt tekstowy1.zsmeie.abcd 
    # pytanie o rekordy pocztowe
-   dig -t MX zsmeie.abcd 
+   dig -t MX poczta.zsmeie.abcd 
    ```
 
 1. Dodaj strefę przeszukiwania wstecz.
