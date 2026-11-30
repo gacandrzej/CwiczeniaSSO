@@ -148,6 +148,12 @@
    dig -t txt tekstowy2.8.9.10.in-addr.arpa  
    ```
 
+   ```bash
+   # po dodaniu srv pojawi się _tcp 
+   ipconfig /flushdns
+   nslookup -type=SRV _ftp._tcp.8.9.10.in-addr.arpa 127.0.0.1
+   ```
+
    ![image10](media/image10.png)
 
 1. Dodaj odpowiednie rekordy tak, aby w przeglądarce działała strona
