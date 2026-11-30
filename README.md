@@ -42,7 +42,7 @@
 - [Ćwiczenia_53_Remote_Desktop_Services_RDS_Win_Serv_2016_v1_online](/cwiczenia/%C4%86wiczenia_53_serwer_windows_Remote_Desktop_Services_RDS_v1/README.md)
 - [Ćwiczenia_54_Windows_Server_Update_Services_WSUS_Win_Serv_2016_v1_online](/cwiczenia/%C4%86wiczenia_54_serwer_windows_Windows_Server_Update_Services_WSUS_v1/README.md)
 - [Ćwiczenia_55_Hyper-V_Win_Serv_2016_v2_online](/cwiczenia/%C4%86wiczenia_55_serwer_windows_Hyper-V_v2/README.md)
-- [Ćwiczenia_56_serwer_windows_2022_instalacja_uslugi_drukowania__GPO_v4](/cwiczenia/%C4%86wiczenia_56_serwer_windows_instalacja_uslugi_drukowania_GPO_v4/README.md)
+- [Ćwiczenia_56_serwer_windows_instalacja_uslugi_drukowania_GPO_v4](/cwiczenia/%C4%86wiczenia_56_serwer_windows_instalacja_uslugi_drukowania_GPO_v4/README.md)
 - [Ćwiczenia_61_ubuntu_server_serw_win11_VPN_wireguard_v1](cwiczenia/Ćwiczenia_61_ubuntu_server_serw_win11_VPN_wireguard_v1/README.md)
 
 <!-- SPIS_TREŚCI_END -->
