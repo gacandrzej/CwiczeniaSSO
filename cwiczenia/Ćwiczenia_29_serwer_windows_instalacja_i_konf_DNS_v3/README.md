@@ -110,11 +110,20 @@
    - alias dla stacji o nazwie twoje_imie
    - alias dla serwera
    - srv
-   - txt
+   - txt o nazwie tekstowy2
    - inny przez Ciebie wybrany
 
 1. Przetestuj działanie DNS dla dodanych rekordów narzędziem nslookup
     na serwerze i stacji roboczej.
+
+   ```bash
+   nslookup -type=PTR 10.9.8.2 
+   ```
+
+   ```bash
+   # zapytanie o alias henryk w strefie wstecznej
+   nslookup -type=CNAME henryk.8.9.10.in-addr.arpa
+   ```
 
    ![image8](media/image8.png)
 
@@ -129,6 +138,15 @@
    ```
 
    na stacji roboczej **ubuntu**.
+
+   ```bash
+   # strefę wsteczną odpytujemy przez -x 
+   dig @10.9.8.1 -x 10.9.8.2 
+   dig -x 10.9.8.1 
+   # o rekord tekstowy 
+   dig -t cname henryk.8.9.10.in-addr.arpa 
+   dig -t txt tekstowy2.8.9.10.in-addr.arpa  
+   ```
 
    ![image10](media/image10.png)
 
