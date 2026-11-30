@@ -38,7 +38,10 @@
 1. Przetestuj działanie DNS dla dodanych rekordów narzędziem nslookup
     na serwerze i stacji roboczej.
 
-   ![image4](media/image4.png)
+   ```bash
+   # Alias serwera 
+   nslookup -type=CNAME ftp.zsmeie.abcd 
+   ```
 
    ```bash
    # test poczty 
@@ -52,8 +55,17 @@
    ```
 
    ```bash
-   # host pc1 
-   nslookup pc1.zsmeie.abcd 
+   # host pc1 dla ipv4
+   nslookup -type=A pc1.zsmeie.abcd 
+   # host dla ipv6
+   nslookup -type=AAAA ipv6.zsmeie.abcd 
+   ```
+
+   ```bash
+   # rekord startowy strefy
+   nslookup -type=SOA zsmeie.abcd
+   # Autorytatywne serwery nazw 
+   nsllokup -type=NS zsmeie.abcd 
    ```
 
    ```bash
@@ -74,6 +86,13 @@
    na stacji roboczej **ubuntu**.
 
    ![image3](media/image3.png)
+
+   ```bash
+   # pytanie o rekordy txt 
+   dig @10.9.8.1 -t txt zsmeie.abcd 
+   # pytanie o rekordy pocztowe
+   dig -t MX zsmeie.abcd 
+   ```
 
 1. Dodaj strefę przeszukiwania wstecz.
 
