@@ -1,4 +1,4 @@
-# Ćwiczenia 29 -- konfiguracja usługi DNS
+# Ćwiczenia 29 -- konfiguracja usługi DNS na Windows serwer
 
 1. Zaloguj się na swoje konto administrator.
 
@@ -39,6 +39,29 @@
     na serwerze i stacji roboczej.
 
    ![image4](media/image4.png)
+
+   ```bash
+   # test poczty 
+   nslookup -type=MX poczta.zsmeie.abcd 
+   nslookup -type=MX mail.zsmeie.abcd 
+   ```
+
+   ```bash
+   # test recordu txt 
+   nslookup -type=TXT tekstowy1.zsmeie.abcd 
+   ```
+
+   ```bash
+   # host pc1 
+   nslookup pc1.zsmeie.abcd 
+   ```
+
+   ```bash
+   # sekord srv
+   nslookup -type=SRV _ftp._tcp.zsmeie.abcd 
+   # jeśli masz błędną odpowiedź to spróbuj:
+   ipconfig /flushdns
+   ```
 
 1. Przetestuj działanie dla dodanych rekordów narzędziami:
 
