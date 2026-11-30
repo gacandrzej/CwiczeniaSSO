@@ -151,7 +151,7 @@
    ```bash
    # po dodaniu srv pojawi się _tcp 
    ipconfig /flushdns
-   nslookup -type=SRV _ftp._tcp.8.9.10.in-addr.arpa 127.0.0.1
+   dig @10.9.8.1 -t SRV _ftp._tcp.8.9.10.in-addr.arpa
    ```
 
    ![image10](media/image10.png)
